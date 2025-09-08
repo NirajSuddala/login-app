@@ -20,8 +20,7 @@ class AuthRepository {
         "audience": "https://${Env.domain}/api/v2/",
         "client_id": Env.clientId,
         "scope": "openid profile email",
-        "connection": Env.connection,
-        "client_secret": Env.clientSecret, 
+        "connection": Env.connection
       }),
     );
 
